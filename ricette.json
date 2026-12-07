@@ -715,5 +715,1865 @@
       }
     ],
     "instructions": "In una ciotola amalgama la farina di ceci e l'acqua fino a formare una pastella bella densa.\nCon una grattugia a fori larghi, grattugia le zucchine. Una volta pronte, uniscile alla pastella.\nScalda un filo d'olio in una padella antiaderente. Mentre attendi che si scaldi, unisci il basilico spezzettato (o la maggiorana) alla pastella e mescola bene. Per finire, aggiusta di sale e pepe.\nQuando la padella sarà ben calda, distribuisci il composto di ceci e zucchine a grosse cucchiaiate. La dimensione sarà tipo quella dei pancake. Lascia cuocere due minuti a fuoco medio, gira le frittelle ben dorate e cuocile due minuti dall'altro lato. Continua fino a quando non avrai terminato l'impasto.\n\nSi può aggiungere anche altro oltre alle zucchine ma regolare quantità."
+  },
+  {
+    "title": "Mezze maniche alla carbonara",
+    "category": "Primi piatti",
+    "link": "",
+    "baseServings": 4,
+    "ingredients": [
+      {
+        "qty": 360,
+        "unit": "g",
+        "name": "Mezze maniche"
+      },
+      {
+        "qty": 80,
+        "unit": "g",
+        "name": "Farina di ceci"
+      },
+      {
+        "qty": 300,
+        "unit": "g",
+        "name": "Tofu affumicato"
+      },
+      {
+        "qty": 40,
+        "unit": "g",
+        "name": "Anacardi"
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Lievito alimentare in fiocchi"
+      },
+      {
+        "qty": 2,
+        "unit": "bustina/e",
+        "name": "Zafferano"
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Olio extravergine di oliva"
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaino/i",
+        "name": "Sale kala namak (opzionale)"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Pepe q.b."
+      }
+    ],
+    "instructions": "1. Ammolla gli anacardi in acqua calda per 10 minuti, poi scolali e sciacquali.\n2. Cuoci le mezze maniche in abbondante acqua salata per il tempo indicato sulla confezione.\n3. Taglia il tofu affumicato a cubetti e rosolalo nell'olio in una padella antiaderente fino a doratura. Tienilo da parte.\n4. Prepara una pastella con la farina di ceci e il doppio del suo peso in acqua, sbattendo con una forchetta. Cuocila in padella antiaderente per 10 minuti, strapazzandola di continuo con un mestolo di legno.\n5. Frulla la pastella con lo zafferano, il lievito alimentare, gli anacardi, il sale kala namak e acqua di cottura della pasta quanto basta per una crema piuttosto liquida. Aggiungi pepe a piacere.\n6. Condisci le mezze maniche con la crema e il tofu affumicato tenuto da parte. Completa ogni piatto con altro pepe nero macinato."
+  },
+  {
+    "title": "Mezze maniche alla carbonara di seitan",
+    "category": "Primi piatti",
+    "link": "",
+    "baseServings": 4,
+    "ingredients": [
+      {
+        "qty": 360,
+        "unit": "g",
+        "name": "Mezze maniche"
+      },
+      {
+        "qty": 300,
+        "unit": "g",
+        "name": "Seitan al naturale"
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaino/i",
+        "name": "Paprika affumicata"
+      },
+      {
+        "qty": 80,
+        "unit": "g",
+        "name": "Farina di ceci"
+      },
+      {
+        "qty": 40,
+        "unit": "g",
+        "name": "Anacardi"
+      },
+      {
+        "qty": 2,
+        "unit": "bustina/e",
+        "name": "Zafferano"
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Lievito alimentare in fiocchi"
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Olio extravergine di oliva"
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaino/i",
+        "name": "Sale kala namak (opzionale)"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Pepe q.b."
+      }
+    ],
+    "instructions": "1. Ammolla gli anacardi in acqua calda per 10 minuti, poi scolali e sciacquali.\n2. Cuoci le mezze maniche in abbondante acqua salata per il tempo indicato sulla confezione.\n3. Taglia il seitan a cubetti, condiscilo con la paprika affumicata e rosolalo nell'olio in una padella antiaderente fino a doratura. Tienilo da parte.\n4. Prepara una pastella con la farina di ceci e il doppio del suo peso in acqua, sbattendo con una forchetta. Cuocila in padella antiaderente per 10 minuti, strapazzandola di continuo con un mestolo di legno.\n5. Frulla la pastella con lo zafferano, il lievito alimentare, gli anacardi, il sale kala namak e acqua di cottura della pasta quanto basta per una crema piuttosto liquida. Aggiungi pepe a piacere.\n6. Condisci le mezze maniche con la crema e il seitan tenuto da parte. Completa ogni piatto con altro pepe nero macinato."
+  },
+  {
+    "title": "Mezze maniche alla carbonara (con panna)",
+    "category": "Primi piatti",
+    "link": "",
+    "baseServings": 4,
+    "ingredients": [
+      {
+        "qty": 360,
+        "unit": "g",
+        "name": "Mezze maniche"
+      },
+      {
+        "qty": 300,
+        "unit": "g",
+        "name": "Tofu affumicato"
+      },
+      {
+        "qty": 200,
+        "unit": "g",
+        "name": "Panna vegetale da cucina"
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Lievito alimentare in fiocchi"
+      },
+      {
+        "qty": 2,
+        "unit": "bustina/e",
+        "name": "Zafferano"
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Olio extravergine di oliva"
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaino/i",
+        "name": "Sale kala namak (opzionale)"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Pepe q.b."
+      }
+    ],
+    "instructions": "1. Cuoci le mezze maniche in abbondante acqua salata per il tempo indicato sulla confezione.\n2. Taglia il tofu affumicato a cubetti e rosolalo nell'olio in una padella antiaderente fino a doratura. Tienilo da parte.\n3. Frulla la panna vegetale con lo zafferano, il lievito alimentare, il sale kala namak e acqua di cottura della pasta quanto basta per una crema piuttosto liquida. Aggiungi pepe a piacere.\n4. Condisci le mezze maniche con la crema e il tofu affumicato tenuto da parte. Completa ogni piatto con altro pepe nero macinato."
+  },
+  {
+    "title": "Rigatoni alla gricia",
+    "category": "Primi piatti",
+    "link": "",
+    "baseServings": 4,
+    "ingredients": [
+      {
+        "qty": 360,
+        "unit": "g",
+        "name": "Rigatoni"
+      },
+      {
+        "qty": 300,
+        "unit": "g",
+        "name": "Tofu affumicato"
+      },
+      {
+        "qty": 80,
+        "unit": "g",
+        "name": "Farina di ceci"
+      },
+      {
+        "qty": 40,
+        "unit": "g",
+        "name": "Anacardi"
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Lievito alimentare in fiocchi"
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Olio extravergine di oliva"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Sale q.b."
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Pepe q.b."
+      }
+    ],
+    "instructions": "1. Ammolla gli anacardi in acqua calda per 10 minuti, poi scolali e sciacquali.\n2. Cuoci i rigatoni in abbondante acqua salata per il tempo indicato sulla confezione.\n3. Taglia il tofu affumicato a cubetti e rosolalo nell'olio in una padella antiaderente fino a doratura. Tienilo da parte.\n4. Prepara una pastella con la farina di ceci e il doppio del suo peso in acqua, sbattendo con una forchetta. Cuocila in padella antiaderente per 10 minuti, strapazzandola di continuo con un mestolo di legno.\n5. Frulla la pastella con il lievito alimentare, gli anacardi e acqua di cottura della pasta quanto basta per una crema piuttosto liquida. Aggiusta di sale e aggiungi pepe a piacere.\n6. Condisci i rigatoni con la crema e il tofu affumicato tenuto da parte. Completa ogni piatto con altro pepe nero macinato."
+  },
+  {
+    "title": "Rigatoni alla gricia con seitan",
+    "category": "Primi piatti",
+    "link": "",
+    "baseServings": 4,
+    "ingredients": [
+      {
+        "qty": 360,
+        "unit": "g",
+        "name": "Rigatoni"
+      },
+      {
+        "qty": 300,
+        "unit": "g",
+        "name": "Seitan al naturale"
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaino/i",
+        "name": "Paprika affumicata"
+      },
+      {
+        "qty": 80,
+        "unit": "g",
+        "name": "Farina di ceci"
+      },
+      {
+        "qty": 40,
+        "unit": "g",
+        "name": "Anacardi"
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Lievito alimentare in fiocchi"
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Olio extravergine di oliva"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Sale q.b."
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Pepe q.b."
+      }
+    ],
+    "instructions": "1. Ammolla gli anacardi in acqua calda per 10 minuti, poi scolali e sciacquali.\n2. Cuoci i rigatoni in abbondante acqua salata per il tempo indicato sulla confezione.\n3. Taglia il seitan a cubetti, condiscilo con la paprika affumicata e rosolalo nell'olio in una padella antiaderente fino a doratura. Tienilo da parte.\n4. Prepara una pastella con la farina di ceci e il doppio del suo peso in acqua, sbattendo con una forchetta. Cuocila in padella antiaderente per 10 minuti, strapazzandola di continuo con un mestolo di legno.\n5. Frulla la pastella con il lievito alimentare, gli anacardi e acqua di cottura della pasta quanto basta per una crema piuttosto liquida. Aggiusta di sale e aggiungi pepe a piacere.\n6. Condisci i rigatoni con la crema e il seitan tenuto da parte. Completa ogni piatto con altro pepe nero macinato."
+  },
+  {
+    "title": "Bucatini all'amatriciana",
+    "category": "Primi piatti",
+    "link": "",
+    "baseServings": 4,
+    "ingredients": [
+      {
+        "qty": 360,
+        "unit": "g",
+        "name": "Bucatini"
+      },
+      {
+        "qty": 300,
+        "unit": "g",
+        "name": "Tofu affumicato"
+      },
+      {
+        "qty": 1,
+        "unit": "",
+        "name": "Cipolla (opzionale)"
+      },
+      {
+        "qty": 500,
+        "unit": "g",
+        "name": "Passata di pomodoro"
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaino/i",
+        "name": "Zucchero"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Peperoncino in fiocchi q.b."
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Lievito alimentare in fiocchi (opzionale)"
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Olio extravergine di oliva"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Sale q.b."
+      }
+    ],
+    "instructions": "1. Trita la cipolla e falla soffriggere con il peperoncino nell'olio in una padella capiente fino a doratura.\n2. Aggiungi il tofu affumicato a cubetti al soffritto e fallo rosolare fino a doratura.\n3. Aggiungi la passata, lo zucchero e il sale e cuoci per 15 minuti a fuoco basso, così il sugo si restringe.\n4. Cuoci i bucatini in abbondante acqua salata per il tempo indicato sulla confezione.\n5. Condisci i bucatini con il sugo all'amatriciana e una spolverata di lievito alimentare."
+  },
+  {
+    "title": "Bucatini all'amatriciana con seitan",
+    "category": "Primi piatti",
+    "link": "",
+    "baseServings": 4,
+    "ingredients": [
+      {
+        "qty": 360,
+        "unit": "g",
+        "name": "Bucatini"
+      },
+      {
+        "qty": 300,
+        "unit": "g",
+        "name": "Seitan al naturale"
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaino/i",
+        "name": "Paprika affumicata"
+      },
+      {
+        "qty": 1,
+        "unit": "",
+        "name": "Cipolla (opzionale)"
+      },
+      {
+        "qty": 500,
+        "unit": "g",
+        "name": "Passata di pomodoro"
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaino/i",
+        "name": "Zucchero"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Peperoncino in fiocchi q.b."
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Lievito alimentare in fiocchi (opzionale)"
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Olio extravergine di oliva"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Sale q.b."
+      }
+    ],
+    "instructions": "1. Trita la cipolla e falla soffriggere con il peperoncino nell'olio in una padella capiente fino a doratura.\n2. Aggiungi il seitan a cubetti al soffritto, condiscilo con la paprika affumicata e fallo rosolare fino a doratura.\n3. Aggiungi la passata, lo zucchero e il sale e cuoci per 20 minuti a fuoco basso, così il sugo si restringe.\n4. Cuoci i bucatini in abbondante acqua salata per il tempo indicato sulla confezione.\n5. Condisci i bucatini con il sugo all'amatriciana e una spolverata di lievito alimentare."
+  },
+  {
+    "title": "Seitan alla cacciatora",
+    "category": "Primi piatti",
+    "link": "",
+    "baseServings": 4,
+    "ingredients": [
+      {
+        "qty": 400,
+        "unit": "g",
+        "name": "Seitan al naturale"
+      },
+      {
+        "qty": 1,
+        "unit": "",
+        "name": "Cipolla rossa (opzionale)"
+      },
+      {
+        "qty": 160,
+        "unit": "g",
+        "name": "Carote"
+      },
+      {
+        "qty": 120,
+        "unit": "g",
+        "name": "Sedano"
+      },
+      {
+        "qty": 200,
+        "unit": "g",
+        "name": "Polpa di pomodoro"
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Salsa di soia"
+      },
+      {
+        "qty": 4,
+        "unit": "foglia/e",
+        "name": "Alloro"
+      },
+      {
+        "qty": 2,
+        "unit": "rametto/i",
+        "name": "Rosmarino"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Timo q.b."
+      },
+      {
+        "qty": 100,
+        "unit": "g",
+        "name": "Vino rosso analcolico"
+      },
+      {
+        "qty": 4,
+        "unit": "cucchiaio/i",
+        "name": "Olive taggiasche denocciolate"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Brodo vegetale q.b."
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Olio extravergine di oliva"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Sale q.b."
+      }
+    ],
+    "instructions": "1. Trita cipolla, sedano, carota e le erbe aromatiche (tranne l'alloro) e falli soffriggere nell'olio in una pentola capiente dai bordi alti fino a doratura.\n2. Taglia il seitan a bocconcini di 2-3 cm e aggiungilo al soffritto. Cuoci 2-3 minuti mescolando spesso, poi sfuma con il vino rosso e la salsa di soia.\n3. Aggiungi la polpa di pomodoro, le olive e l'alloro, poi copri con il brodo vegetale. Cuoci con il coperchio a fiamma dolce per almeno 30 minuti, mescolando ogni tanto. Alla fine togli il coperchio e alza la fiamma finché il liquido in eccesso evapora.\n4. Aggiusta di sale e servi."
+  },
+  {
+    "title": "Risotto ai cannellini con timo e semi di finocchio",
+    "category": "Primi piatti",
+    "link": "",
+    "baseServings": 4,
+    "ingredients": [
+      {
+        "qty": 360,
+        "unit": "g",
+        "name": "Riso carnaroli"
+      },
+      {
+        "qty": 300,
+        "unit": "g",
+        "name": "Fagioli cannellini cotti"
+      },
+      {
+        "qty": 1,
+        "unit": "",
+        "name": "Cipolla (opzionale)"
+      },
+      {
+        "qty": 4,
+        "unit": "cucchiaio/i",
+        "name": "Semi di finocchio"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Timo q.b."
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Lievito alimentare in fiocchi"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Brodo vegetale q.b."
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaio/i",
+        "name": "Olio extravergine di oliva"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Sale q.b."
+      }
+    ],
+    "instructions": "1. Frulla i fagioli con il lievito alimentare e brodo vegetale quanto basta per una crema liscia e omogenea. Aggiusta di sale.\n2. Trita la cipolla e falla soffriggere nell'olio in una pentola capiente dai bordi alti.\n3. Aggiungi il riso alla pentola con il soffritto e tostalo per 2-3 minuti.\n4. Aggiungendo un mestolo di brodo vegetale alla volta, porta il riso a metà cottura. Unisci la crema di fagioli e i semi di finocchio tostati e finisci la cottura aggiungendo altro brodo. Servi decorando ogni piatto con le foglioline di timo."
+  },
+  {
+    "title": "Risotto alle cipolle rosse caramellate al balsamico",
+    "category": "Primi piatti",
+    "link": "",
+    "baseServings": 4,
+    "ingredients": [
+      {
+        "qty": 360,
+        "unit": "g",
+        "name": "Riso carnaroli"
+      },
+      {
+        "qty": 4,
+        "unit": "",
+        "name": "Cipolle rosse"
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaino/i",
+        "name": "Zucchero"
+      },
+      {
+        "qty": 40,
+        "unit": "g",
+        "name": "Anacardi"
+      },
+      {
+        "qty": 1,
+        "unit": "",
+        "name": "Limone"
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaio/i",
+        "name": "Lievito alimentare in fiocchi"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Brodo vegetale q.b."
+      },
+      {
+        "qty": 4,
+        "unit": "cucchiaio/i",
+        "name": "Aceto balsamico"
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Olio extravergine di oliva"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Sale q.b."
+      }
+    ],
+    "instructions": "1. Ricotta: ammolla gli anacardi in acqua bollente per 10 minuti, scolali, sciacquali e frullali con il succo di limone, il lievito alimentare, un pizzico di sale e acqua fredda pari al peso degli anacardi da secchi.\n2. Affetta le cipolle e cuocile nell'olio con lo zucchero e un pizzico di sale per 5 minuti senza coperchio, mescolando ogni tanto. Sfuma con l'aceto balsamico e cuoci a fuoco medio senza coperchio per altri 20 minuti, mescolando spesso. Tienile da parte.\n3. Nella stessa pentola tosta il riso per 2-3 minuti.\n4. Aggiungendo un mestolo di brodo vegetale alla volta, porta il riso a metà cottura. Unisci le cipolle caramellate e finisci la cottura aggiungendo altro brodo. Manteca con la ricotta e servi."
+  },
+  {
+    "title": "Cotolette di ceci",
+    "category": "Primi piatti",
+    "link": "",
+    "baseServings": 4,
+    "ingredients": [
+      {
+        "qty": 160,
+        "unit": "g",
+        "name": "Farina di ceci"
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaio/i",
+        "name": "Amido di mais"
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaino/i",
+        "name": "Paprika dolce"
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaino/i",
+        "name": "Cumino"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Pangrattato q.b."
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Olio extravergine di oliva"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Sale q.b."
+      }
+    ],
+    "instructions": "1. In una ciotola mescola farina di ceci, amido di mais, sale, paprika e cumino. Aggiungi acqua a temperatura ambiente (poco meno del peso della farina) e mescola fino a ottenere un impasto lavorabile.\n2. Preleva piccole porzioni di impasto, passale in un piatto con abbondante pangrattato facendolo aderire bene e schiacciale a forma di cotoletta.\n3. Scalda l'olio in una padella antiaderente e cuoci le cotolette circa 2 minuti per lato a fuoco medio."
+  },
+  {
+    "title": "Polpette di ceci e patate al rosmarino",
+    "category": "Primi piatti",
+    "link": "",
+    "baseServings": 4,
+    "ingredients": [
+      {
+        "qty": 320,
+        "unit": "g",
+        "name": "Ceci cotti"
+      },
+      {
+        "qty": 500,
+        "unit": "g",
+        "name": "Patate"
+      },
+      {
+        "qty": 2,
+        "unit": "rametto/i",
+        "name": "Rosmarino"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Pangrattato q.b."
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Olio extravergine di oliva"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Sale q.b."
+      }
+    ],
+    "instructions": "1. Sbuccia le patate, tagliale a cubetti e lessale in acqua salata per 15 minuti. Scolale e schiacciale.\n2. Frulla nel mixer ceci, patate, rosmarino tritato, olio e sale fino a una consistenza abbastanza omogenea.\n3. Trasferisci il composto in una ciotola e aggiungi poco alla volta il pangrattato finché diventa compatto e malleabile.\n4. Preleva piccole porzioni di composto e forma delle polpette tonde, leggermente schiacciate.\n5. Disponi le polpette su una teglia con carta forno, spennellale con olio da entrambi i lati e cuocile in forno statico a 200° per 20 minuti, girandole a metà cottura."
+  },
+  {
+    "title": "Burger di ceci ai peperoni",
+    "category": "Primi piatti",
+    "link": "",
+    "baseServings": 4,
+    "ingredients": [
+      {
+        "qty": 400,
+        "unit": "g",
+        "name": "Ceci cotti"
+      },
+      {
+        "qty": 400,
+        "unit": "g",
+        "name": "Peperoni rossi"
+      },
+      {
+        "qty": 1,
+        "unit": "",
+        "name": "Cipolla (opzionale)"
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaino/i",
+        "name": "Paprika affumicata"
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaio/i",
+        "name": "Salsa di soia (opzionale)"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Prezzemolo q.b."
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Pangrattato q.b."
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Olio extravergine di oliva"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Sale q.b."
+      }
+    ],
+    "instructions": "1. Fai soffriggere la cipolla tritata nell'olio fino a doratura. Aggiungi i peperoni a listarelle, senza semi e coste bianche, sfuma con la salsa di soia e cuoci senza coperchio per 15 minuti mescolando spesso. Aggiusta di sale.\n2. Frulla nel mixer peperoni, ceci, prezzemolo e paprika affumicata fino a una consistenza abbastanza omogenea. Aggiusta di sale.\n3. Trasferisci il composto in una ciotola e aggiungi poco alla volta il pangrattato finché diventa compatto e malleabile.\n4. Preleva piccole porzioni di composto e dai la classica forma schiacciata dei burger, a mano o con un coppapasta.\n5. Disponi i burger su una teglia con carta forno, spennellali con olio da entrambi i lati e cuocili in forno statico a 200° per 20 minuti, girandoli a metà cottura."
+  },
+  {
+    "title": "Burger di cannellini ai pomodori secchi e olive",
+    "category": "Primi piatti",
+    "link": "",
+    "baseServings": 4,
+    "ingredients": [
+      {
+        "qty": 400,
+        "unit": "g",
+        "name": "Fagioli cannellini cotti"
+      },
+      {
+        "qty": 1,
+        "unit": "",
+        "name": "Cipolla (opzionale)"
+      },
+      {
+        "qty": 8,
+        "unit": "",
+        "name": "Pomodori secchi"
+      },
+      {
+        "qty": 4,
+        "unit": "cucchiaio/i",
+        "name": "Olive taggiasche denocciolate"
+      },
+      {
+        "qty": 12,
+        "unit": "foglia/e",
+        "name": "Basilico"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Pangrattato q.b."
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Olio extravergine di oliva"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Sale q.b."
+      }
+    ],
+    "instructions": "1. Reidrata i pomodori secchi in acqua tiepida per 10 minuti, poi frullali nel mixer con cannellini, olive, cipolla e basilico fino a una consistenza abbastanza omogenea. Aggiusta di sale.\n2. Trasferisci il composto in una ciotola e aggiungi poco alla volta il pangrattato finché diventa compatto e malleabile.\n3. Preleva piccole porzioni di composto e dai la classica forma schiacciata dei burger, a mano o con un coppapasta.\n4. Disponi i burger su una teglia con carta forno, spennellali con olio da entrambi i lati e cuocili in forno statico a 200° per 20 minuti, girandoli a metà cottura."
+  },
+  {
+    "title": "Polpette di lenticchie, spinaci e patate",
+    "category": "Primi piatti",
+    "link": "",
+    "baseServings": 4,
+    "ingredients": [
+      {
+        "qty": 400,
+        "unit": "g",
+        "name": "Lenticchie cotte"
+      },
+      {
+        "qty": 300,
+        "unit": "g",
+        "name": "Spinaci freschi"
+      },
+      {
+        "qty": 1,
+        "unit": "spicchio/i",
+        "name": "Aglio (opzionale)"
+      },
+      {
+        "qty": 400,
+        "unit": "g",
+        "name": "Patate"
+      },
+      {
+        "qty": 40,
+        "unit": "g",
+        "name": "Cipolla (opzionale)"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Pangrattato q.b."
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Olio extravergine di oliva"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Sale q.b."
+      }
+    ],
+    "instructions": "1. In una padella capiente fai soffriggere l'aglio in metà dell'olio. Aggiungi gli spinaci, sala e cuoci con il coperchio a fuoco medio per 10 minuti, mescolando ogni tanto.\n2. Sbuccia le patate, tagliale a cubetti e lessale in acqua salata per 15 minuti. Scolale e schiacciale.\n3. Frulla nel mixer lenticchie, spinaci, patate, cipolla e sale fino a una consistenza abbastanza omogenea.\n4. Trasferisci il composto in una ciotola e aggiungi poco alla volta il pangrattato finché diventa compatto e malleabile.\n5. Preleva piccole porzioni di composto e forma delle polpette tonde, leggermente schiacciate. Se vuoi una crosticina croccante, passale nel pangrattato.\n6. Disponi le polpette su una teglia con carta forno, spennellale con il resto dell'olio da entrambi i lati e cuocile in forno statico a 200° per 20 minuti, girandole a metà cottura."
+  },
+  {
+    "title": "Curry di ceci e verdure invernali con riso basmati",
+    "category": "Primi piatti",
+    "link": "",
+    "baseServings": 4,
+    "ingredients": [
+      {
+        "qty": 360,
+        "unit": "g",
+        "name": "Riso basmati"
+      },
+      {
+        "qty": 400,
+        "unit": "g",
+        "name": "Ceci cotti"
+      },
+      {
+        "qty": 200,
+        "unit": "g",
+        "name": "Patate"
+      },
+      {
+        "qty": 200,
+        "unit": "g",
+        "name": "Carote"
+      },
+      {
+        "qty": 80,
+        "unit": "g",
+        "name": "Spinacino"
+      },
+      {
+        "qty": 400,
+        "unit": "g",
+        "name": "Zucca (pulita)"
+      },
+      {
+        "qty": 1,
+        "unit": "",
+        "name": "Cipolla (opzionale)"
+      },
+      {
+        "qty": 2,
+        "unit": "cm",
+        "name": "Zenzero fresco"
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaino/i",
+        "name": "Curry"
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaino/i",
+        "name": "Cumino"
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaino/i",
+        "name": "Paprika dolce"
+      },
+      {
+        "qty": 400,
+        "unit": "g",
+        "name": "Latte di cocco"
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Olio extravergine di oliva"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Sale q.b."
+      }
+    ],
+    "instructions": "1. Cuoci il riso basmati seguendo le istruzioni sulla confezione.\n2. Trita la cipolla, grattugia lo zenzero e falli soffriggere con le spezie nell'olio in una pentola capiente dai bordi alti fino a doratura.\n3. Aggiungi zucca, carote e patate tagliate a cubetti. Sala e cuoci per 10 minuti senza coperchio, mescolando spesso.\n4. Aggiungi il latte di cocco e i ceci e cuoci altri 10 minuti. Se il curry si asciuga, allungalo con poca acqua calda alla volta. Negli ultimi minuti aggiungi lo spinacino poco per volta, così le foglie appassiscono con il calore.\n5. Servi il curry di ceci e verdure invernali con il riso basmati."
+  },
+  {
+    "title": "Curry di ceci e verdure estive con riso basmati",
+    "category": "Primi piatti",
+    "link": "",
+    "baseServings": 4,
+    "ingredients": [
+      {
+        "qty": 360,
+        "unit": "g",
+        "name": "Riso basmati"
+      },
+      {
+        "qty": 400,
+        "unit": "g",
+        "name": "Ceci cotti"
+      },
+      {
+        "qty": 200,
+        "unit": "g",
+        "name": "Patate"
+      },
+      {
+        "qty": 80,
+        "unit": "g",
+        "name": "Spinacino"
+      },
+      {
+        "qty": 300,
+        "unit": "g",
+        "name": "Zucchine"
+      },
+      {
+        "qty": 300,
+        "unit": "g",
+        "name": "Peperoni rossi"
+      },
+      {
+        "qty": 1,
+        "unit": "",
+        "name": "Cipolla (opzionale)"
+      },
+      {
+        "qty": 2,
+        "unit": "cm",
+        "name": "Zenzero fresco"
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaino/i",
+        "name": "Curry"
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaino/i",
+        "name": "Cumino"
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaino/i",
+        "name": "Paprika dolce"
+      },
+      {
+        "qty": 400,
+        "unit": "g",
+        "name": "Latte di cocco"
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Olio extravergine di oliva"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Sale q.b."
+      }
+    ],
+    "instructions": "1. Cuoci il riso basmati seguendo le istruzioni sulla confezione.\n2. Trita la cipolla, grattugia lo zenzero e falli soffriggere con le spezie nell'olio in una pentola capiente dai bordi alti fino a doratura.\n3. Aggiungi patate e zucchine a cubetti e il peperone senza semi e coste bianche. Sala e cuoci per 10 minuti senza coperchio, mescolando spesso.\n4. Aggiungi il latte di cocco e i ceci e cuoci altri 10 minuti. Se il curry si asciuga, allungalo con poca acqua calda alla volta. Negli ultimi minuti aggiungi lo spinacino poco per volta, così le foglie appassiscono con il calore.\n5. Servi il curry di ceci e verdure estive con il riso basmati."
+  },
+  {
+    "title": "Burger di soia",
+    "category": "Primi piatti",
+    "link": "",
+    "baseServings": 4,
+    "ingredients": [
+      {
+        "qty": 200,
+        "unit": "g",
+        "name": "Granulare di soia"
+      },
+      {
+        "qty": 1,
+        "unit": "",
+        "name": "Cipolla (opzionale)"
+      },
+      {
+        "qty": 80,
+        "unit": "g",
+        "name": "Carote"
+      },
+      {
+        "qty": 120,
+        "unit": "g",
+        "name": "Sedano"
+      },
+      {
+        "qty": 4,
+        "unit": "cucchiaio/i",
+        "name": "Salsa di soia"
+      },
+      {
+        "qty": 2,
+        "unit": "rametto/i",
+        "name": "Rosmarino"
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Concentrato di pomodoro"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Paprika affumicata q.b."
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Prezzemolo q.b."
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Pangrattato q.b."
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Brodo vegetale q.b."
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Olio extravergine di oliva"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Sale q.b."
+      }
+    ],
+    "instructions": "1. Trita sedano, carota, metà della cipolla e le foglie di rosmarino e falli soffriggere in metà dell'olio in una padella capiente fino a doratura. Aggiungi il granulare di soia, sfuma con la salsa di soia e portalo a cottura aggiungendo un mestolo di brodo caldo alla volta.\n2. Frulla nel mixer il granulare con prezzemolo, paprika affumicata e concentrato di pomodoro fino a una consistenza abbastanza omogenea. Aggiusta di sale.\n3. Trasferisci il composto in una ciotola e aggiungi poco alla volta il pangrattato finché diventa compatto e malleabile.\n4. Preleva piccole porzioni di composto e dai la classica forma schiacciata dei burger, a mano o con un coppapasta.\n5. Disponi i burger su una teglia con carta forno, spennellali con il resto dell'olio da entrambi i lati e cuocili in forno statico a 200° per 20 minuti, girandoli a metà cottura."
+  },
+  {
+    "title": "Polpette di lenticchie con purè di patate",
+    "category": "Primi piatti",
+    "link": "",
+    "baseServings": 4,
+    "ingredients": [
+      {
+        "qty": 400,
+        "unit": "g",
+        "name": "Lenticchie cotte"
+      },
+      {
+        "qty": 1,
+        "unit": "",
+        "name": "Cipolla (opzionale)"
+      },
+      {
+        "qty": 1,
+        "unit": "spicchio/i",
+        "name": "Aglio (opzionale)"
+      },
+      {
+        "qty": 4,
+        "unit": "",
+        "name": "Pomodori secchi"
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaino/i",
+        "name": "Timo"
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Salsa di soia (opzionale)"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Pangrattato q.b."
+      },
+      {
+        "qty": 1200,
+        "unit": "g",
+        "name": "Patate"
+      },
+      {
+        "qty": 400,
+        "unit": "g",
+        "name": "Latte di avena senza zucchero"
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Lievito alimentare in fiocchi"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Noce moscata (opzionale) q.b."
+      },
+      {
+        "qty": 4,
+        "unit": "cucchiaio/i",
+        "name": "Olio extravergine di oliva"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Sale q.b."
+      }
+    ],
+    "instructions": "1. Reidrata i pomodori secchi in acqua tiepida per 10 minuti. Frullali nel mixer con lenticchie, cipolla tritata, aglio, timo, salsa di soia e un pizzico di sale fino a una consistenza abbastanza omogenea.\n2. Trasferisci il composto in una ciotola e aggiungi poco alla volta il pangrattato finché diventa compatto e malleabile.\n3. Preleva piccole porzioni di composto e forma delle polpette tonde, leggermente schiacciate.\n4. Scalda metà dell'olio in una padella antiaderente e cuoci le polpette per 10 minuti a fuoco basso, girandole ogni tanto.\n5. Lessa le patate con la buccia in acqua non salata per circa 20 minuti, finché sono morbide (prova con la forchetta). Falle intiepidire, sbucciale e schiacciale con lo schiacciapatate.\n6. Purè: metti le patate in un pentolino e aggiungi poco alla volta il latte di avena caldo. Cuoci a fuoco medio per 10 minuti mescolando sempre con una frusta per evitare grumi. Aggiusta di noce moscata e sale e manteca con il resto dell'olio e il lievito alimentare.\n7. Servi le polpette con il purè."
+  },
+  {
+    "title": "Hamburger di fagioli rossi e patate dolci",
+    "category": "Primi piatti",
+    "link": "",
+    "baseServings": 4,
+    "ingredients": [
+      {
+        "qty": 4,
+        "unit": "",
+        "name": "Bun per burger"
+      },
+      {
+        "qty": 320,
+        "unit": "g",
+        "name": "Fagioli rossi cotti"
+      },
+      {
+        "qty": 300,
+        "unit": "g",
+        "name": "Patate dolci"
+      },
+      {
+        "qty": 0.5,
+        "unit": "",
+        "name": "Cipolla (opzionale)"
+      },
+      {
+        "qty": 80,
+        "unit": "g",
+        "name": "Noci sgusciate"
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaio/i",
+        "name": "Sciroppo d'agave"
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Salsa barbecue"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Pangrattato q.b."
+      },
+      {
+        "qty": 100,
+        "unit": "g",
+        "name": "Cavolo viola"
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Maionese vegetale"
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaino/i",
+        "name": "Senape"
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaio/i",
+        "name": "Aceto di mele"
+      },
+      {
+        "qty": 100,
+        "unit": "g",
+        "name": "Carote"
+      },
+      {
+        "qty": 20,
+        "unit": "g",
+        "name": "Lattuga"
+      },
+      {
+        "qty": 80,
+        "unit": "g",
+        "name": "Pomodori"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Cetriolini sottaceto q.b."
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaino/i",
+        "name": "Paprika affumicata"
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaino/i",
+        "name": "Cumino"
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaio/i",
+        "name": "Olio extravergine di oliva"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Sale q.b."
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Pepe (opzionale) q.b."
+      }
+    ],
+    "instructions": "1. Bucherella la patata dolce con la forchetta, senza sbucciarla, e cuocila in forno statico a 220° per 30 minuti. Sbucciala quando è ancora calda.\n2. Frulla nel mixer fagioli, patata dolce, noci, cipolla, cumino, paprika affumicata, salsa barbecue, sciroppo d'agave e olio fino a una consistenza abbastanza omogenea. Aggiusta di sale e pepe.\n3. Trasferisci il composto in una ciotola e aggiungi poco alla volta il pangrattato finché diventa compatto e malleabile.\n4. Preleva piccole porzioni di composto e dai la classica forma schiacciata dei burger, a mano o con un coppapasta.\n5. Disponi i burger su una teglia con carta forno, spennellali con olio da entrambi i lati e cuocili in forno statico a 200° per 20 minuti, girandoli a metà cottura.\n6. Coleslaw: taglia le carote a julienne e il cavolo viola a listarelle e mettili in un'insalatiera. In una ciotola mescola maionese, aceto di mele, senape e sale, poi versa il condimento sulle verdure e mescola bene.\n7. Taglia i bun a metà e scaldali in forno o in padella. Farciscili con pomodoro a fette, lattuga, cetriolini, coleslaw e il burger."
+  },
+  {
+    "title": "Rigatoni alla 'nduja",
+    "category": "Primi piatti",
+    "link": "",
+    "baseServings": 4,
+    "ingredients": [
+      {
+        "qty": 360,
+        "unit": "g",
+        "name": "Rigatoni"
+      },
+      {
+        "qty": 120,
+        "unit": "g",
+        "name": "Tofu affumicato"
+      },
+      {
+        "qty": 1,
+        "unit": "",
+        "name": "Cipolla rossa"
+      },
+      {
+        "qty": 8,
+        "unit": "",
+        "name": "Pomodori secchi"
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaio/i",
+        "name": "Concentrato di pomodoro"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Peperoncino in fiocchi q.b."
+      },
+      {
+        "qty": 8,
+        "unit": "foglia/e",
+        "name": "Basilico"
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Olio extravergine di oliva"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Sale q.b."
+      }
+    ],
+    "instructions": "1. Cuoci i rigatoni in abbondante acqua salata per il tempo indicato sulla confezione.\n2. Trita la cipolla e falla soffriggere nell'olio in una padella capiente fino a doratura.\n3. 'Nduja: frulla il tofu affumicato con i pomodori secchi, il concentrato di pomodoro e il peperoncino fino a un composto granuloso.\n4. Aggiungi la 'nduja al soffritto e cuoci per 5 minuti, mescolando spesso.\n5. Condisci i rigatoni con la 'nduja e completa con le foglie di basilico."
+  },
+  {
+    "title": "Cotolette di ceci agli asparagi",
+    "category": "Primi piatti",
+    "link": "",
+    "baseServings": 4,
+    "ingredients": [
+      {
+        "qty": 160,
+        "unit": "g",
+        "name": "Farina di ceci"
+      },
+      {
+        "qty": 100,
+        "unit": "g",
+        "name": "Asparagi"
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaio/i",
+        "name": "Amido di mais"
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaino/i",
+        "name": "Cumino"
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaino/i",
+        "name": "Paprika dolce"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Pangrattato q.b."
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Olio extravergine di oliva"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Sale q.b."
+      }
+    ],
+    "instructions": "1. Separa le punte degli asparagi dal gambo e lessale in acqua salata per 10 minuti. Schiacciale con la forchetta.\n2. In una ciotola mescola farina di ceci, amido di mais, sale, paprika e cumino. Aggiungi acqua a temperatura ambiente (poco meno del peso della farina) e gli asparagi schiacciati, e mescola fino a un impasto lavorabile.\n3. Preleva piccole porzioni di impasto, passale in un piatto con abbondante pangrattato facendolo aderire bene e schiacciale a forma di cotoletta.\n4. Scalda l'olio in una padella antiaderente e cuoci le cotolette circa 2 minuti per lato a fuoco medio."
+  },
+  {
+    "title": "Club sandwich al non uovo",
+    "category": "Primi piatti",
+    "link": "",
+    "baseServings": 1,
+    "ingredients": [
+      {
+        "qty": 3,
+        "unit": "fetta/e",
+        "name": "Pane in cassetta"
+      },
+      {
+        "qty": 100,
+        "unit": "g",
+        "name": "Tofu al naturale"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Lattuga q.b."
+      },
+      {
+        "qty": 0.25,
+        "unit": "",
+        "name": "Pomodoro"
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaio/i",
+        "name": "Maionese vegetale"
+      },
+      {
+        "qty": 0.25,
+        "unit": "",
+        "name": "Cipollotto"
+      },
+      {
+        "qty": 0.25,
+        "unit": "cucchiaino/i",
+        "name": "Curcuma in polvere"
+      },
+      {
+        "qty": 0.25,
+        "unit": "cucchiaino/i",
+        "name": "Sale kala namak"
+      }
+    ],
+    "instructions": "1. Non uovo: in una ciotola mescola maionese, curcuma, sale kala namak e cipollotto tritato. Unisci il tofu sbriciolato grossolanamente con le mani e mescola bene.\n2. Tosta il pane. Spalma il non uovo su una fetta e aggiungi lattuga e pomodoro a fette. Copri con un'altra fetta, spalma ancora il non uovo e aggiungi altra lattuga e pomodoro. Chiudi con la terza fetta e taglia il sandwich a metà in diagonale."
+  },
+  {
+    "title": "Risotto con crema di ceci, alga nori e pomodori secchi",
+    "category": "Primi piatti",
+    "link": "",
+    "baseServings": 4,
+    "ingredients": [
+      {
+        "qty": 360,
+        "unit": "g",
+        "name": "Riso carnaroli"
+      },
+      {
+        "qty": 300,
+        "unit": "g",
+        "name": "Ceci cotti"
+      },
+      {
+        "qty": 2,
+        "unit": "foglio/i",
+        "name": "Alga nori"
+      },
+      {
+        "qty": 8,
+        "unit": "",
+        "name": "Pomodori secchi"
+      },
+      {
+        "qty": 1,
+        "unit": "",
+        "name": "Cipolla (opzionale)"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Brodo vegetale q.b."
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Olio extravergine di oliva"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Sale q.b."
+      }
+    ],
+    "instructions": "1. Frulla i ceci con brodo vegetale quanto basta per una crema liscia e omogenea. Aggiusta di sale.\n2. Trita al coltello cipolla, pomodori secchi e alga nori e soffriggili nell'olio per 3-4 minuti in una pentola capiente dai bordi alti.\n3. Aggiungi il riso alla pentola con il soffritto e tostalo per 2-3 minuti.\n4. Aggiungendo un mestolo di brodo vegetale alla volta, porta il riso a metà cottura. Unisci la crema di ceci e finisci la cottura aggiungendo altro brodo. Se ti piace, decora ogni piatto con altri pomodori secchi tritati."
+  },
+  {
+    "title": "Risotto alla zucca mantecato al sesamo e miso",
+    "category": "Primi piatti",
+    "link": "",
+    "baseServings": 4,
+    "ingredients": [
+      {
+        "qty": 360,
+        "unit": "g",
+        "name": "Riso carnaroli"
+      },
+      {
+        "qty": 400,
+        "unit": "g",
+        "name": "Zucca (pulita)"
+      },
+      {
+        "qty": 2,
+        "unit": "",
+        "name": "Scalogno (opzionale)"
+      },
+      {
+        "qty": 60,
+        "unit": "g",
+        "name": "Tahina (burro di sesamo)"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Semi di sesamo q.b."
+      },
+      {
+        "qty": 4,
+        "unit": "cucchiaino/i",
+        "name": "Miso"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Brodo vegetale q.b."
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Olio extravergine di oliva"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Sale q.b."
+      }
+    ],
+    "instructions": "1. Trita lo scalogno e soffriggilo nell'olio in una pentola capiente dai bordi alti.\n2. Aggiungi la zucca tagliata a cubetti molto piccoli, sala e cuoci 10 minuti a fuoco medio senza coperchio, mescolando ogni tanto. Tienila da parte.\n3. Nella stessa pentola tosta il riso per 2-3 minuti.\n4. Aggiungendo un mestolo di brodo vegetale alla volta, porta il riso a metà cottura. Unisci la zucca e finisci la cottura aggiungendo altro brodo. Quando è quasi pronto, manteca con la tahina e il miso. Aggiusta di sale e servi con una spolverata di semi di sesamo."
+  },
+  {
+    "title": "Vegan butter tofu",
+    "category": "Primi piatti",
+    "link": "",
+    "baseServings": 4,
+    "ingredients": [
+      {
+        "qty": 320,
+        "unit": "g",
+        "name": "Riso basmati"
+      },
+      {
+        "qty": 400,
+        "unit": "g",
+        "name": "Tofu al naturale"
+      },
+      {
+        "qty": 1,
+        "unit": "",
+        "name": "Cipolla (opzionale)"
+      },
+      {
+        "qty": 2,
+        "unit": "spicchio/i",
+        "name": "Aglio (opzionale)"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Amido di mais q.b."
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Concentrato di pomodoro"
+      },
+      {
+        "qty": 400,
+        "unit": "g",
+        "name": "Latte di cocco"
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaino/i",
+        "name": "Garam masala"
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaino/i",
+        "name": "Curry"
+      },
+      {
+        "qty": 2,
+        "unit": "cm",
+        "name": "Zenzero fresco"
+      },
+      {
+        "qty": 2,
+        "unit": "",
+        "name": "Cipollotto (opzionale)"
+      },
+      {
+        "qty": 20,
+        "unit": "g",
+        "name": "Burro vegetale"
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Olio extravergine di oliva"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Sale q.b."
+      }
+    ],
+    "instructions": "1. Cuoci il riso basmati per assorbimento seguendo le istruzioni sulla confezione.\n2. Taglia il tofu a cubetti, passalo nell'amido di mais e cuocilo in padella antiaderente con l'olio per 5 minuti. Aggiusta di sale.\n3. Salsa: fai soffriggere aglio e cipolla tritati e lo zenzero grattugiato nel burro fuso in una padella capiente fino a doratura. Unisci latte di cocco, concentrato di pomodoro e spezie e cuoci a fuoco medio senza coperchio per 10 minuti, mescolando spesso. Quando la salsa si è ristretta, aggiungi il tofu e mescola delicatamente.\n4. Metti qualche cucchiaio di riso in un piatto fondo, aggiungi il butter tofu e completa con la parte verde del cipollotto a fettine sottili."
+  },
+  {
+    "title": "Köfte di lenticchie con salsa allo yogurt",
+    "category": "Primi piatti",
+    "link": "",
+    "baseServings": 4,
+    "ingredients": [
+      {
+        "qty": 400,
+        "unit": "g",
+        "name": "Lenticchie cotte"
+      },
+      {
+        "qty": 1,
+        "unit": "spicchio/i",
+        "name": "Aglio (opzionale)"
+      },
+      {
+        "qty": 1,
+        "unit": "",
+        "name": "Cipolla (opzionale)"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Menta q.b."
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Coriandolo q.b."
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaino/i",
+        "name": "Paprika dolce"
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaino/i",
+        "name": "Cumino"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Cannella q.b."
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaino/i",
+        "name": "Semi di coriandolo"
+      },
+      {
+        "qty": 300,
+        "unit": "g",
+        "name": "Yogurt di soia al naturale"
+      },
+      {
+        "qty": 1,
+        "unit": "",
+        "name": "Limone"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Pangrattato q.b."
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Olio extravergine di oliva"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Sale q.b."
+      }
+    ],
+    "instructions": "1. Salsa: in una ciotola mescola lo yogurt di soia con il succo di limone e un pizzico di sale. Tienila da parte.\n2. Frulla nel mixer lenticchie, aglio, cipolla, menta, coriandolo, semi di coriandolo macinati, cumino, paprika, cannella e un pizzico di sale fino a una consistenza abbastanza omogenea.\n3. Trasferisci il composto in una ciotola e aggiungi poco alla volta il pangrattato finché diventa compatto e malleabile.\n4. Preleva piccole porzioni di composto e dai alle köfte la classica forma allungata e leggermente schiacciata.\n5. Disponi le köfte su una teglia con carta forno, spennellale con olio da entrambi i lati e cuocile in forno statico a 200° per 20 minuti, girandole a metà cottura. Servile con la salsa allo yogurt."
+  },
+  {
+    "title": "Zuppa dei centenari",
+    "category": "Primi piatti",
+    "link": "",
+    "baseServings": 4,
+    "ingredients": [
+      {
+        "qty": 600,
+        "unit": "g",
+        "name": "Fagioli dall'occhio cotti"
+      },
+      {
+        "qty": 300,
+        "unit": "g",
+        "name": "Finocchi"
+      },
+      {
+        "qty": 400,
+        "unit": "g",
+        "name": "Pomodori pelati"
+      },
+      {
+        "qty": 1,
+        "unit": "",
+        "name": "Cipolla (opzionale)"
+      },
+      {
+        "qty": 2,
+        "unit": "spicchio/i",
+        "name": "Aglio (opzionale)"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Aneto q.b."
+      },
+      {
+        "qty": 2,
+        "unit": "foglia/e",
+        "name": "Alloro"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Brodo vegetale q.b."
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Olio extravergine di oliva"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Sale q.b."
+      }
+    ],
+    "instructions": "1. Trita cipolla e aglio, taglia i finocchi a cubetti e falli soffriggere nell'olio in una pentola capiente dai bordi alti fino a doratura.\n2. Aggiungi fagioli, pelati e alloro e cuoci 5 minuti senza coperchio, mescolando spesso. Aggiusta di sale.\n3. Aggiungi brodo vegetale fino a coprire di circa 3 cm e cuoci a fuoco medio senza coperchio per 30 minuti.\n4. Togli l'alloro e servi con aneto tritato e un filo d'olio su ogni piatto."
+  },
+  {
+    "title": "Spaghetti al non tonno",
+    "category": "Primi piatti",
+    "link": "",
+    "baseServings": 4,
+    "ingredients": [
+      {
+        "qty": 360,
+        "unit": "g",
+        "name": "Spaghetti"
+      },
+      {
+        "qty": 500,
+        "unit": "g",
+        "name": "Passata di pomodoro"
+      },
+      {
+        "qty": 1,
+        "unit": "",
+        "name": "Cipolla (opzionale)"
+      },
+      {
+        "qty": 400,
+        "unit": "g",
+        "name": "Ceci cotti"
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Capperi"
+      },
+      {
+        "qty": 2,
+        "unit": "foglio/i",
+        "name": "Alga nori"
+      },
+      {
+        "qty": 1,
+        "unit": "",
+        "name": "Limone"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Prezzemolo (opzionale) q.b."
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Olio extravergine di oliva"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Sale q.b."
+      }
+    ],
+    "instructions": "1. Non tonno: schiaccia grossolanamente i ceci con una forchetta. Aggiungi capperi e alga nori tritati, succo di limone, metà dell'olio e sale.\n2. Trita la cipolla e falla soffriggere nel resto dell'olio in una padella capiente fino a doratura.\n3. Unisci la passata e il non tonno, sala e cuoci a fuoco medio per 20 minuti, mescolando ogni tanto.\n4. Cuoci gli spaghetti in abbondante acqua salata per il tempo indicato sulla confezione.\n5. Condisci gli spaghetti con il sugo e, se ti piace, completa con prezzemolo tritato."
+  },
+  {
+    "title": "Brasato di seitan con purè",
+    "category": "Primi piatti",
+    "link": "https://www.cucinabotanica.com/ricette/brasato-di-seitan-con-pure/",
+    "baseServings": 4,
+    "ingredients": [
+      {
+        "qty": 2,
+        "unit": "",
+        "name": "Carote"
+      },
+      {
+        "qty": 2,
+        "unit": "gambo/i",
+        "name": "Sedano"
+      },
+      {
+        "qty": 1,
+        "unit": "",
+        "name": "Cipolla"
+      },
+      {
+        "qty": 2,
+        "unit": "bistecca/he",
+        "name": "Seitan al naturale"
+      },
+      {
+        "qty": 2,
+        "unit": "cucchiaio/i",
+        "name": "Concentrato di pomodoro"
+      },
+      {
+        "qty": 4,
+        "unit": "cucchiaio/i",
+        "name": "Salsa di soia"
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaino/i",
+        "name": "Sciroppo d'acero (o zucchero di canna)"
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaino/i",
+        "name": "Glassa di aceto balsamico"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Rosmarino q.b."
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Timo q.b."
+      },
+      {
+        "qty": 2,
+        "unit": "foglia/e",
+        "name": "Alloro"
+      },
+      {
+        "qty": 400,
+        "unit": "g",
+        "name": "Brodo vegetale"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Olio extravergine di oliva q.b."
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Sale q.b."
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Pepe q.b."
+      },
+      {
+        "qty": 1000,
+        "unit": "g",
+        "name": "Patate (purè)"
+      },
+      {
+        "qty": 1,
+        "unit": "cucchiaio/i",
+        "name": "Burro vegetale o margarina (purè)"
+      },
+      {
+        "qty": 280,
+        "unit": "g",
+        "name": "Latte di soia senza zucchero né aromi (purè)"
+      },
+      {
+        "qty": 0,
+        "unit": "",
+        "name": "Sale (purè) q.b."
+      }
+    ],
+    "instructions": "1. Taglia carote, sedano e cipolla a pezzi irregolari e spezzetta il seitan a mano in bocconcini.\n2. Fai soffriggere le verdure con un filo d'olio in una pentola capiente per un paio di minuti. Quando sono dorate, aggiungi il seitan e rosolalo.\n3. Unisci concentrato di pomodoro, salsa di soia, sciroppo d'acero e glassa di aceto balsamico e mescola bene.\n4. Aggiungi le erbe aromatiche e copri con il brodo. Cuoci con il coperchio a fuoco basso per circa 30 minuti, mescolando ogni tanto. A fine cottura regola di sale e pepe.\n5. Intanto lessa le patate in abbondante acqua salata per circa 40 minuti, finché sono morbide.\n6. Purè: scola le patate ancora calde e schiacciale in una padella alta. Incorpora il burro vegetale e il latte di soia caldo poco alla volta, montando con una frusta fino a un composto liscio. Spegni e sala a piacere.\n7. Servi il purè con il brasato di seitan."
   }
 ]
