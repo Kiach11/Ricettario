@@ -58,6 +58,34 @@
     .portion-controls { display: flex; align-items: center; gap: 10px; background: #edf2f7; padding: 10px; border-radius: 8px; margin: 10px 0; }
     .portion-controls input { width: 70px; margin: 0; text-align: center; }
     
+    .category-header { font-size: 1rem; color: var(--primary); margin: 22px 4px 10px; padding-bottom: 6px; border-bottom: 2px solid #feebc8; display: flex; justify-content: space-between; align-items: baseline; }
+    .category-header:first-child { margin-top: 4px; }
+    .category-header small { color: #718096; font-weight: normal; font-size: 0.8rem; }
+
+    .header-actions { display: flex; gap: 8px; }
+    .cart-badge { background: white; color: var(--primary); border-radius: 10px; padding: 1px 7px; font-size: 0.8rem; margin-left: 4px; }
+    .card-cart-btn { background: #fff7ed; border: 1px solid #fbd38d; border-radius: 8px; padding: 6px 9px; font-size: 1rem; cursor: pointer; flex: 0 0 auto; }
+    .add-cart-row { display: flex; gap: 10px; align-items: center; margin: 0 0 10px; }
+    .add-cart-row .btn { flex: 1; }
+
+    .cart-item { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--border); }
+    .cart-item-title { flex: 1; min-width: 0; font-weight: bold; }
+    .cart-item-title small { display: block; font-weight: normal; color: #718096; }
+    .cart-item input { width: 64px; margin: 0; text-align: center; padding: 6px; }
+    .cart-remove { background: none; border: none; color: #e53e3e; font-size: 1.1rem; cursor: pointer; padding: 4px; }
+    .cart-status { font-size: 0.8rem; color: #718096; margin: 6px 0 12px; min-height: 1em; }
+    .modal-actions { display: flex; gap: 8px; justify-content: space-between; flex-wrap: wrap; margin-top: 16px; }
+
+    .shop-section { font-size: 0.95rem; color: #4a5568; margin: 18px 0 6px; }
+    .shop-item { display: flex; gap: 10px; align-items: flex-start; padding: 8px 0; border-bottom: 1px solid var(--border); cursor: pointer; }
+    .shop-item input { width: 20px; height: 20px; margin: 2px 0 0; flex: 0 0 20px; }
+    .shop-item .shop-text { flex: 1; }
+    .shop-item .shop-sources { display: block; font-size: 0.78rem; color: #718096; margin-top: 2px; }
+    .shop-item.checked .shop-main { text-decoration: line-through; color: #a0aec0; }
+
+    .toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); background: #2d3748; color: white; padding: 10px 16px; border-radius: 8px; font-size: 0.9rem; z-index: 300; opacity: 0; transition: opacity 0.2s; pointer-events: none; max-width: 90%; text-align: center; }
+    .toast.show { opacity: 1; }
+
     .loading-overlay { display: none; position: fixed; top:0; left:0; width:100%; height:100%; background: rgba(255,255,255,0.8); z-index: 200; justify-content: center; align-items: center; font-weight: bold; color: var(--primary); }
   </style>
 </head>
@@ -68,7 +96,10 @@
 <div class="app-container">
   <header>
     <h1>📖 Ricettario</h1>
-    <button class="btn" onclick="openModal()">+ Nuova</button>
+    <div class="header-actions">
+      <button class="btn btn-secondary" onclick="openCartModal()">🛒 Spesa<span class="cart-badge" id="cartBadge">0</span></button>
+      <button class="btn" onclick="openModal()">+ Nuova</button>
+    </div>
   </header>
 
   <div class="status-bar">
@@ -154,6 +185,9 @@
       <span>Porzioni desiderate:</span>
       <input type="number" id="currentServings" min="1" onchange="updateScaledIngredients()">
     </div>
+    <div class="add-cart-row">
+      <button class="btn" onclick="addCurrentToCart()">🛒 Aggiungi alla spesa</button>
+    </div>
 
     <h3>Ingredienti</h3>
     <ul id="viewIngredients"></ul>
@@ -170,6 +204,40 @@
     </div>
   </div>
 </div>
+
+<!-- Modal Carrello -->
+<div class="modal" id="cartModal">
+  <div class="modal-content">
+    <h2 style="margin-top:0;">🛒 Carrello della spesa</h2>
+    <div class="cart-status" id="cartStatus"></div>
+    <div id="cartItems"></div>
+    <div class="modal-actions">
+      <button class="btn btn-danger btn-sm" onclick="clearCart()">Svuota</button>
+      <div style="display:flex; gap:8px;">
+        <button class="btn btn-secondary" onclick="closeCartModal()">Chiudi</button>
+        <button class="btn" id="calcBtn" onclick="openShoppingList()">🧮 Calcola spesa</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal Lista della spesa -->
+<div class="modal" id="shopModal">
+  <div class="modal-content">
+    <h2 style="margin-top:0;">📝 Lista della spesa</h2>
+    <div class="cart-status" id="shopSummary"></div>
+    <div id="shopList"></div>
+    <div class="modal-actions">
+      <button class="btn btn-secondary" onclick="backToCart()">← Carrello</button>
+      <div style="display:flex; gap:8px;">
+        <button class="btn btn-secondary" onclick="copyShoppingList()">📋 Copia</button>
+        <button class="btn" onclick="closeShopModal()">Chiudi</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
 
 <script>
   const REPO_OWNER = 'kiach11';
@@ -338,6 +406,7 @@
       localStorage.setItem('gh_pat', token.trim());
       updateStatus();
       loadRecipesFromGitHub();
+      loadCart();
     }
   }
 
@@ -431,7 +500,8 @@
       .filter(item => selectedCategory === 'ALL' || item.recipe.category === selectedCategory)
       .filter(item => matchesSearch(item.recipe, query, mode));
 
-    filteredItems.sort((a, b) => a.recipe.title.localeCompare(b.recipe.title, 'it', { sensitivity: 'base' }));
+    const byName = (a, b) => a.localeCompare(b, 'it', { sensitivity: 'base' });
+    filteredItems.sort((a, b) => byName(a.recipe.title.trim(), b.recipe.title.trim()));
 
     if (filteredItems.length === 0) {
       list.innerHTML = '<p style="text-align:center; color:#718096; margin-top:30px;">Nessuna ricetta trovata.</p>';
@@ -442,25 +512,42 @@
     if (query) {
       html += `<p style="color:#718096; font-size:0.85rem; margin:0 0 10px 4px;">${filteredItems.length} ricett${filteredItems.length === 1 ? 'a trovata' : 'e trovate'}</p>`;
     }
-    filteredItems.forEach(item => {
+
+    const cardHtml = item => {
       const r = item.recipe;
       const i = item.index;
       const thumbSrc = photoUrl(r.thumb || r.photo);
-      html += `
+      return `
         <div class="card" onclick="viewRecipe(${i})">
           <div class="card-row">
             ${thumbSrc ? `<img class="card-thumb" src="${thumbSrc}" alt="" loading="lazy" onerror="this.style.display='none'">` : ''}
             <div class="card-body">
               <div class="card-header">
                 <strong>${r.title}</strong>
-                <span class="tag">${r.category}</span>
+                ${selectedCategory === 'ALL' ? '' : `<span class="tag">${r.category}</span>`}
               </div>
               <small style="color:#718096; display:block; margin-top:5px;">Porzioni base: ${r.baseServings}</small>
             </div>
+            <button class="card-cart-btn" title="Aggiungi alla spesa (${r.baseServings} porzioni)" onclick="event.stopPropagation(); addToCart(${i}, ${Number(r.baseServings) || 1})">🛒</button>
           </div>
         </div>
       `;
-    });
+    };
+
+    if (selectedCategory === 'ALL') {
+      // Tutte le categorie: gruppi in ordine alfabetico, ricette in ordine alfabetico dentro ogni gruppo
+      const groups = {};
+      filteredItems.forEach(item => {
+        const cat = (item.recipe.category || 'Senza categoria').trim();
+        (groups[cat] = groups[cat] || []).push(item);
+      });
+      Object.keys(groups).sort(byName).forEach(cat => {
+        html += `<h3 class="category-header">${cat} <small>${groups[cat].length}</small></h3>`;
+        groups[cat].forEach(item => { html += cardHtml(item); });
+      });
+    } else {
+      filteredItems.forEach(item => { html += cardHtml(item); });
+    }
     list.innerHTML = html;
   }
 
@@ -704,8 +791,344 @@
     }
   }
 
+  // =====================================================================
+  //  FAI LA SPESA
+  //  Il carrello è salvato in carrello.json nel repo (e in una copia locale
+  //  nel browser, usata se GitHub non è raggiungibile o manca il token).
+  // =====================================================================
+  const CART_PATH = 'carrello.json';
+  const CART_LOCAL_KEY = 'ricettario_carrello';
+  let cart = { items: [], checked: [] };   // items: [{ title, servings }], checked: chiavi ingredienti spuntati
+  let cartSha = null;
+  let cartSaveTimer = null;
+  let cartSaving = false;
+  let cartSaveAgain = false;
+  let lastShoppingList = null;
+
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(showToast._timer);
+    showToast._timer = setTimeout(() => t.classList.remove('show'), 2200);
+  }
+
+  function sanitizeCart(c) {
+    const items = Array.isArray(c && c.items) ? c.items
+      .filter(it => it && typeof it.title === 'string')
+      .map(it => ({ title: it.title, servings: Math.max(1, Number(it.servings) || 1) })) : [];
+    const checked = Array.isArray(c && c.checked) ? c.checked.filter(k => typeof k === 'string') : [];
+    return { items, checked };
+  }
+
+  function saveCartLocal() {
+    try { localStorage.setItem(CART_LOCAL_KEY, JSON.stringify(cart)); } catch (e) {}
+  }
+
+  function setCartStatus(text) {
+    const el = document.getElementById('cartStatus');
+    if (el) el.textContent = text;
+  }
+
+  async function loadCart() {
+    try {
+      const local = localStorage.getItem(CART_LOCAL_KEY);
+      if (local) cart = sanitizeCart(JSON.parse(local));
+    } catch (e) {}
+    try {
+      const token = getToken();
+      const headers = token ? { 'Authorization': `token ${token}` } : {};
+      const res = await fetch(contentsUrl(CART_PATH) + `?ref=${BRANCH}`, { headers, cache: 'no-store' });
+      if (res.ok) {
+        const data = await res.json();
+        cartSha = data.sha;
+        cart = sanitizeCart(JSON.parse(b64_to_utf8(data.content)));
+        saveCartLocal();
+      } else if (res.status === 404) {
+        cartSha = null;   // il file verrà creato al primo salvataggio
+      }
+    } catch (err) {
+      console.warn('Carrello non letto da GitHub, uso la copia locale', err);
+    }
+    updateCartBadge();
+  }
+
+  // Salvataggio su GitHub con un piccolo ritardo, così più modifiche di fila diventano un solo commit
+  function persistCart() {
+    saveCartLocal();
+    updateCartBadge();
+    if (!getToken()) {
+      setCartStatus('Salvato solo su questo dispositivo (imposta il token per salvarlo su GitHub).');
+      return;
+    }
+    setCartStatus('Modifiche in attesa di salvataggio...');
+    clearTimeout(cartSaveTimer);
+    cartSaveTimer = setTimeout(saveCartToGitHub, 1500);
+  }
+
+  async function saveCartToGitHub() {
+    if (cartSaving) { cartSaveAgain = true; return; }
+    cartSaving = true;
+    setCartStatus('Salvataggio su GitHub...');
+    try {
+      const headers = { 'Authorization': `token ${getToken()}` };
+      const getRes = await fetch(contentsUrl(CART_PATH) + `?ref=${BRANCH}`, { headers, cache: 'no-store' });
+      if (getRes.ok) cartSha = (await getRes.json()).sha;
+      else if (getRes.status === 404) cartSha = null;
+
+      const body = {
+        message: 'Aggiornato carrello della spesa',
+        content: utf8_to_b64(JSON.stringify(cart, null, 2)),
+        branch: BRANCH
+      };
+      if (cartSha) body.sha = cartSha;
+      const putRes = await fetch(contentsUrl(CART_PATH), {
+        method: 'PUT',
+        headers: { ...headers, 'Content-Type': 'application/json' },
+        body: JSON.stringify(body)
+      });
+      if (putRes.ok) {
+        cartSha = (await putRes.json()).content.sha;
+        setCartStatus('✓ Salvato su GitHub');
+      } else {
+        const err = await putRes.json().catch(() => ({}));
+        setCartStatus('⚠️ Non salvato su GitHub: ' + (err.message || 'errore') + '. Resta salvato su questo dispositivo.');
+      }
+    } catch (err) {
+      setCartStatus('⚠️ GitHub non raggiungibile. Il carrello resta salvato su questo dispositivo.');
+    } finally {
+      cartSaving = false;
+      if (cartSaveAgain) { cartSaveAgain = false; saveCartToGitHub(); }
+    }
+  }
+
+  function findRecipeByTitle(title) {
+    return recipes.find(r => r.title.trim() === title.trim());
+  }
+
+  function updateCartBadge() {
+    document.getElementById('cartBadge').textContent = cart.items.length;
+  }
+
+  function addToCart(index, servings) {
+    const recipe = recipes[index];
+    if (!recipe) return;
+    servings = Math.max(1, Number(servings) || 1);
+    const existing = cart.items.find(it => it.title.trim() === recipe.title.trim());
+    if (existing) {
+      existing.servings += servings;
+      showToast(`🛒 ${recipe.title}: ora ${existing.servings} porzioni`);
+    } else {
+      cart.items.push({ title: recipe.title, servings });
+      showToast(`🛒 Aggiunta: ${recipe.title} (${servings} porzioni)`);
+    }
+    persistCart();
+  }
+
+  function addCurrentToCart() {
+    if (currentActiveIndex === null) return;
+    addToCart(currentActiveIndex, document.getElementById('currentServings').value);
+  }
+
+  function openCartModal() {
+    renderCart();
+    document.getElementById('cartModal').style.display = 'flex';
+  }
+
+  function closeCartModal() {
+    document.getElementById('cartModal').style.display = 'none';
+  }
+
+  function renderCart() {
+    const box = document.getElementById('cartItems');
+    document.getElementById('calcBtn').disabled = cart.items.length === 0;
+    if (cart.items.length === 0) {
+      box.innerHTML = '<p style="color:#718096; text-align:center; margin:20px 0;">Il carrello è vuoto.<br>Aggiungi ricette con il pulsante 🛒 nell\'elenco o dalla ricetta aperta.</p>';
+      return;
+    }
+    let html = '';
+    cart.items.forEach((it, k) => {
+      const recipe = findRecipeByTitle(it.title);
+      const note = recipe ? `${recipe.category} · base ${recipe.baseServings} porzioni` : '⚠️ ricetta non trovata (rinominata o eliminata?)';
+      html += `
+        <div class="cart-item">
+          <div class="cart-item-title">${it.title}<small>${note}</small></div>
+          <input type="number" min="1" value="${it.servings}" onchange="setCartServings(${k}, this.value)" aria-label="Porzioni">
+          <button class="cart-remove" onclick="removeFromCart(${k})" title="Togli dal carrello">✕</button>
+        </div>`;
+    });
+    box.innerHTML = html;
+  }
+
+  function setCartServings(k, value) {
+    if (!cart.items[k]) return;
+    cart.items[k].servings = Math.max(1, parseInt(value) || 1);
+    persistCart();
+    renderCart();
+  }
+
+  function removeFromCart(k) {
+    cart.items.splice(k, 1);
+    persistCart();
+    renderCart();
+  }
+
+  function clearCart() {
+    if (cart.items.length === 0) return;
+    if (!confirm('Vuoi svuotare il carrello della spesa?')) return;
+    cart = { items: [], checked: [] };
+    persistCart();
+    renderCart();
+  }
+
+  // ---------- Calcolo della lista ----------
+  const UNIT_ALIASES = {
+    'kg': { unit: 'g', factor: 1000 }, 'g': { unit: 'g', factor: 1 },
+    'l': { unit: 'ml', factor: 1000 }, 'ml': { unit: 'ml', factor: 1 },
+    'cucchiaini': { unit: 'cucchiaino/i', factor: 1 }, 'cucchiaino': { unit: 'cucchiaino/i', factor: 1 },
+    'cucchiaiano/i': { unit: 'cucchiaino/i', factor: 1 },
+    'cucchiai': { unit: 'cucchiaio/i', factor: 1 }, 'cucchiaio': { unit: 'cucchiaio/i', factor: 1 }
+  };
+
+  function normUnit(unit) {
+    const u = (unit || '').trim();
+    return UNIT_ALIASES[u.toLowerCase()] || { unit: u, factor: 1 };
+  }
+
+  function cleanIngredientName(name) {
+    let n = (name || '').trim();
+    const optional = /\(\s*opzionale\s*\)/i.test(n);
+    n = n.replace(/\(\s*opzionale\s*\)/ig, '').replace(/\bq\.?\s*b\.?\s*$/i, '').replace(/\s{2,}/g, ' ').trim();
+    return { name: n, optional };
+  }
+
+  function formatQty(q) {
+    if (q >= 100) return String(Math.round(q));
+    if (q >= 10) return String(Math.round(q * 10) / 10).replace('.', ',');
+    return String(Math.round(q * 100) / 100).replace('.', ',');
+  }
+
+  function buildShoppingList() {
+    const measured = {};   // chiave -> { name, unit, qty, sources: [] }
+    const qb = {};         // chiave -> { name, sources: [] }
+    const missing = [];
+
+    cart.items.forEach(it => {
+      const recipe = findRecipeByTitle(it.title);
+      if (!recipe) { missing.push(it.title); return; }
+      const factor = it.servings / (Number(recipe.baseServings) || 1);
+      (recipe.ingredients || []).forEach(ing => {
+        const { name, optional } = cleanIngredientName(ing.name);
+        if (!name) return;
+        const label = recipe.title.trim() + (optional ? ' (opz.)' : '');
+        if (!ing.qty) {
+          const key = 'qb|' + normalize(name);
+          qb[key] = qb[key] || { name, sources: [] };
+          if (!qb[key].sources.includes(label)) qb[key].sources.push(label);
+          return;
+        }
+        const { unit, factor: unitFactor } = normUnit(ing.unit);
+        const qty = ing.qty * unitFactor * factor;
+        const key = normalize(name) + '|' + unit.toLowerCase();
+        measured[key] = measured[key] || { name, unit, qty: 0, sources: [] };
+        measured[key].qty += qty;
+        measured[key].sources.push(`${label} ${formatQty(qty)}${unit ? ' ' + unit : ''}`);
+      });
+    });
+
+    const byName = (a, b) => a.name.localeCompare(b.name, 'it', { sensitivity: 'base' });
+    const measuredList = Object.entries(measured).map(([key, v]) => {
+      // Sopra 1000 g / 1000 ml mostro kg / L
+      let qty = v.qty, unit = v.unit;
+      if (unit === 'g' && qty >= 1000) { qty /= 1000; unit = 'kg'; }
+      if (unit === 'ml' && qty >= 1000) { qty /= 1000; unit = 'L'; }
+      return { key, name: v.name, text: `${formatQty(qty)}${unit ? ' ' + unit : ''}`, sources: v.sources };
+    }).sort(byName);
+    const qbList = Object.entries(qb).map(([key, v]) => ({ key, name: v.name, text: 'q.b.', sources: v.sources })).sort(byName);
+    return { measuredList, qbList, missing };
+  }
+
+  function openShoppingList() {
+    if (cart.items.length === 0) return;
+    lastShoppingList = buildShoppingList();
+    renderShoppingList();
+    closeCartModal();
+    document.getElementById('shopModal').style.display = 'flex';
+  }
+
+  function renderShoppingList() {
+    const { measuredList, qbList, missing } = lastShoppingList;
+    const totalServings = cart.items.reduce((s, it) => s + it.servings, 0);
+    document.getElementById('shopSummary').textContent =
+      `${cart.items.length} ricett${cart.items.length === 1 ? 'a' : 'e'} · ${totalServings} porzioni in tutto` +
+      (missing.length ? ` · ⚠️ non trovate: ${missing.join(', ')}` : '');
+
+    const itemHtml = it => {
+      const checked = cart.checked.includes(it.key);
+      return `
+        <label class="shop-item${checked ? ' checked' : ''}">
+          <input type="checkbox" ${checked ? 'checked' : ''} onchange="toggleShopItem('${encodeURIComponent(it.key).replace(/'/g, '%27')}', this)">
+          <span class="shop-text">
+            <span class="shop-main"><strong>${it.name}</strong> — ${it.text}</span>
+            <span class="shop-sources">${it.sources.join(' · ')}</span>
+          </span>
+        </label>`;
+    };
+
+    let html = '';
+    if (measuredList.length) {
+      html += `<h3 class="shop-section">Da comprare (${measuredList.length})</h3>`;
+      html += measuredList.map(itemHtml).join('');
+    }
+    if (qbList.length) {
+      html += `<h3 class="shop-section">Da controllare in casa (q.b.)</h3>`;
+      html += qbList.map(itemHtml).join('');
+    }
+    document.getElementById('shopList').innerHTML = html || '<p style="color:#718096;">Nessun ingrediente.</p>';
+  }
+
+  function toggleShopItem(encodedKey, checkbox) {
+    const key = decodeURIComponent(encodedKey);
+    cart.checked = cart.checked.filter(k => k !== key);
+    if (checkbox.checked) cart.checked.push(key);
+    checkbox.closest('.shop-item').classList.toggle('checked', checkbox.checked);
+    persistCart();
+  }
+
+  function backToCart() {
+    closeShopModal();
+    openCartModal();
+  }
+
+  function closeShopModal() {
+    document.getElementById('shopModal').style.display = 'none';
+  }
+
+  async function copyShoppingList() {
+    if (!lastShoppingList) return;
+    const { measuredList, qbList } = lastShoppingList;
+    const line = it => `${cart.checked.includes(it.key) ? '☑' : '☐'} ${it.name} — ${it.text}`;
+    let text = '🛒 Lista della spesa\n\n' + measuredList.map(line).join('\n');
+    if (qbList.length) text += '\n\nDa controllare in casa:\n' + qbList.map(it => `☐ ${it.name}`).join('\n');
+    text += '\n\nRicette: ' + cart.items.map(it => `${it.title} (${it.servings} porz.)`).join(', ');
+    try {
+      await navigator.clipboard.writeText(text);
+      showToast('📋 Lista copiata');
+    } catch (e) {
+      // Ripiego per i browser che non permettono la copia automatica
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('📋 Lista copiata'); }
+      catch (err) { alert(text); }
+      ta.remove();
+    }
+  }
+
   updateStatus();
   loadRecipesFromGitHub();
+  loadCart();
 </script>
 </body>
 </html>
