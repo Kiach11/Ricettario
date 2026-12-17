@@ -34,8 +34,21 @@
     .filter-bar { background: var(--card-bg); padding: 10px; border-radius: 8px; border: 1px solid var(--border); margin-bottom: 15px; display: flex; align-items: center; gap: 10px; }
     .filter-bar label { font-size: 0.85rem; font-weight: bold; color: #4a5568; }
 
+    .search-bar { background: var(--card-bg); padding: 10px; border-radius: 8px; border: 1px solid var(--border); margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
+    .search-bar select { width: auto; flex: 0 0 auto; margin: 0; }
+    .search-bar input { flex: 1; margin: 0; min-width: 0; }
+    .search-clear { background: none; border: none; font-size: 1.1rem; color: #718096; cursor: pointer; padding: 4px 6px; }
+
     .card { background: var(--card-bg); border-radius: 12px; padding: 16px; margin-bottom: 12px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); border: 1px solid var(--border); cursor: pointer; }
-    .card-header { display: flex; justify-content: space-between; align-items: center; }
+    .card-row { display: flex; gap: 12px; align-items: center; }
+    .card-body { flex: 1; min-width: 0; }
+    .card-thumb { width: 64px; height: 64px; border-radius: 8px; object-fit: cover; flex: 0 0 64px; background: #edf2f7; }
+    .card-header { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+
+    .photo-preview { display: none; margin: 0 0 10px 0; }
+    .photo-preview img { width: 100%; max-height: 220px; object-fit: cover; border-radius: 8px; display: block; }
+    .photo-preview .btn { margin-top: 8px; }
+    .view-photo { width: 100%; max-height: 320px; object-fit: cover; border-radius: 10px; margin: 10px 0; display: none; }
     .tag { background: #feebc8; color: #c05621; padding: 4px 8px; border-radius: 6px; font-size: 0.8rem; font-weight: bold; }
 
     .modal { display: none; position: fixed; top:0; left:0; width:100%; height:100%; background: rgba(0,0,0,0.5); justify-content: center; align-items: center; padding: 16px; z-index: 100; }
@@ -67,6 +80,15 @@
     <button class="btn btn-secondary btn-sm" onclick="loadRecipesFromGitHub()">🔄 Ricarica da Git</button>
   </div>
 
+  <div class="search-bar">
+    <select id="searchMode" onchange="renderRecipes()" aria-label="Cerca in">
+      <option value="title">🔍 Titolo</option>
+      <option value="ingredients">🥕 Ingredienti</option>
+    </select>
+    <input type="search" id="searchInput" placeholder="Cerca per titolo..." oninput="renderRecipes()" autocomplete="off">
+    <button class="search-clear" id="searchClear" onclick="clearSearch()" title="Cancella ricerca" style="display:none;">✕</button>
+  </div>
+
   <div class="filter-bar">
     <label for="filterCategory">📁 Categoria:</label>
     <select id="filterCategory" style="margin: 0;" onchange="renderRecipes()">
@@ -94,6 +116,13 @@
       <label>Link Origine (Opzionale)</label>
       <input type="url" id="link" placeholder="https://...">
 
+      <label>Foto (Opzionale)</label>
+      <input type="file" id="photoInput" accept="image/*" onchange="onPhotoSelected(event)">
+      <div class="photo-preview" id="photoPreview">
+        <img id="photoPreviewImg" alt="Anteprima foto">
+        <button type="button" class="btn btn-danger btn-sm" onclick="removePhoto()">🗑️ Rimuovi foto</button>
+      </div>
+
       <label>Porzioni Base</label>
       <input type="number" id="baseServings" value="4" min="1" required>
 
@@ -119,6 +148,7 @@
       <span class="tag" id="viewCategory"></span>
     </div>
     <p id="viewLink" style="margin: 5px 0; font-size: 0.9rem;"></p>
+    <img id="viewPhoto" class="view-photo" alt="Foto della ricetta">
 
     <div class="portion-controls">
       <span>Porzioni desiderate:</span>
@@ -147,9 +177,155 @@
   const FILE_PATH = 'ricette.json';
   const API_URL = `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/contents/${FILE_PATH}`;
 
+  const BRANCH = 'main';
+  const PHOTO_DIR = 'foto';
+  const PHOTO_MAX = 1200;   // lato lungo della foto grande, in px
+  const THUMB_MAX = 200;    // lato lungo della miniatura, in px
+
   let recipes = [];
   let currentFileSha = null;
   let currentActiveIndex = null;
+
+  // Stato della foto nel modulo: null = nessuna modifica, 'remove' = da togliere, Blob pair = nuova foto
+  let pendingPhoto = null;
+  // Foto appena caricate: mostrate subito da memoria, finché GitHub non le rende disponibili
+  const localPhotoCache = {};
+
+  // ---------- Foto ----------
+  function contentsUrl(path) {
+    return `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/contents/${path.split('/').map(encodeURIComponent).join('/')}`;
+  }
+
+  function photoUrl(path) {
+    if (!path) return '';
+    if (localPhotoCache[path]) return localPhotoCache[path];
+    return `https://raw.githubusercontent.com/${REPO_OWNER}/${REPO_NAME}/${BRANCH}/${path}`;
+  }
+
+  function loadImage(file) {
+    return new Promise((resolve, reject) => {
+      const url = URL.createObjectURL(file);
+      const img = new Image();
+      img.onload = () => { URL.revokeObjectURL(url); resolve(img); };
+      img.onerror = () => { URL.revokeObjectURL(url); reject(new Error('Immagine non leggibile')); };
+      img.src = url;
+    });
+  }
+
+  function resizeToJpeg(img, maxSide, quality) {
+    const scale = Math.min(1, maxSide / Math.max(img.naturalWidth, img.naturalHeight));
+    const canvas = document.createElement('canvas');
+    canvas.width = Math.round(img.naturalWidth * scale);
+    canvas.height = Math.round(img.naturalHeight * scale);
+    const ctx = canvas.getContext('2d');
+    ctx.fillStyle = '#ffffff';
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+    ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+    return new Promise(resolve => canvas.toBlob(resolve, 'image/jpeg', quality));
+  }
+
+  function blobToBase64(blob) {
+    return new Promise((resolve, reject) => {
+      const reader = new FileReader();
+      reader.onload = () => resolve(reader.result.split(',')[1]);
+      reader.onerror = reject;
+      reader.readAsDataURL(blob);
+    });
+  }
+
+  function slugify(text) {
+    return (text || 'ricetta').normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+      .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 40) || 'ricetta';
+  }
+
+  async function onPhotoSelected(e) {
+    const file = e.target.files[0];
+    if (!file) return;
+    try {
+      const img = await loadImage(file);
+      const full = await resizeToJpeg(img, PHOTO_MAX, 0.82);
+      const thumb = await resizeToJpeg(img, THUMB_MAX, 0.8);
+      pendingPhoto = { full, thumb };
+      showPhotoPreview(URL.createObjectURL(full));
+    } catch (err) {
+      alert('Non riesco a leggere questa immagine. Prova con una foto JPG o PNG.');
+      e.target.value = '';
+    }
+  }
+
+  function showPhotoPreview(src) {
+    const box = document.getElementById('photoPreview');
+    if (src) {
+      document.getElementById('photoPreviewImg').src = src;
+      box.style.display = 'block';
+    } else {
+      document.getElementById('photoPreviewImg').removeAttribute('src');
+      box.style.display = 'none';
+    }
+  }
+
+  function removePhoto() {
+    pendingPhoto = 'remove';
+    document.getElementById('photoInput').value = '';
+    showPhotoPreview(null);
+  }
+
+  async function uploadRepoFile(path, blob, message) {
+    const res = await fetch(contentsUrl(path), {
+      method: 'PUT',
+      headers: { 'Authorization': `token ${getToken()}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ message, content: await blobToBase64(blob), branch: BRANCH })
+    });
+    if (!res.ok) {
+      const data = await res.json().catch(() => ({}));
+      throw new Error(data.message || 'caricamento foto non riuscito');
+    }
+    localPhotoCache[path] = URL.createObjectURL(blob);
+  }
+
+  // Elimina un file dal repo. Se non riesce, la ricetta resta comunque salvata.
+  async function deleteRepoFile(path, message) {
+    if (!path) return;
+    try {
+      const headers = { 'Authorization': `token ${getToken()}` };
+      const getRes = await fetch(contentsUrl(path) + `?ref=${BRANCH}`, { headers, cache: 'no-store' });
+      if (!getRes.ok) return;
+      const { sha } = await getRes.json();
+      await fetch(contentsUrl(path), {
+        method: 'DELETE',
+        headers: { ...headers, 'Content-Type': 'application/json' },
+        body: JSON.stringify({ message, sha, branch: BRANCH })
+      });
+    } catch (err) {
+      console.warn('Foto non eliminata:', path, err);
+    }
+  }
+
+  async function deleteRecipePhotos(recipe) {
+    if (!recipe) return;
+    await deleteRepoFile(recipe.photo, `Eliminata foto: ${recipe.title}`);
+    await deleteRepoFile(recipe.thumb, `Eliminata miniatura: ${recipe.title}`);
+  }
+
+  // ---------- Ricerca ----------
+  function normalize(text) {
+    return (text || '').toString().normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+  }
+
+  function matchesSearch(recipe, query, mode) {
+    if (!query) return true;
+    const words = query.split(/\s+/).filter(Boolean);
+    const haystack = mode === 'ingredients'
+      ? normalize((recipe.ingredients || []).map(i => i.name).join(' | '))
+      : normalize(recipe.title);
+    return words.every(w => haystack.includes(w));
+  }
+
+  function clearSearch() {
+    document.getElementById('searchInput').value = '';
+    renderRecipes();
+    document.getElementById('searchInput').focus();
+  }
 
   function getToken() {
     return localStorage.getItem('gh_pat') || '';
@@ -241,11 +417,19 @@
   function renderRecipes() {
     const list = document.getElementById('recipeList');
     const selectedCategory = document.getElementById('filterCategory').value;
+    const mode = document.getElementById('searchMode').value;
+    const rawQuery = document.getElementById('searchInput').value;
+    const query = normalize(rawQuery);
+    document.getElementById('searchInput').placeholder = mode === 'ingredients'
+      ? 'Cerca per ingrediente (es. ceci tofu)...'
+      : 'Cerca per titolo...';
+    document.getElementById('searchClear').style.display = rawQuery ? 'inline' : 'none';
     list.innerHTML = '';
 
     let filteredItems = recipes
       .map((recipe, index) => ({ recipe, index }))
-      .filter(item => selectedCategory === 'ALL' || item.recipe.category === selectedCategory);
+      .filter(item => selectedCategory === 'ALL' || item.recipe.category === selectedCategory)
+      .filter(item => matchesSearch(item.recipe, query, mode));
 
     filteredItems.sort((a, b) => a.recipe.title.localeCompare(b.recipe.title, 'it', { sensitivity: 'base' }));
 
@@ -254,19 +438,30 @@
       return;
     }
 
+    let html = '';
+    if (query) {
+      html += `<p style="color:#718096; font-size:0.85rem; margin:0 0 10px 4px;">${filteredItems.length} ricett${filteredItems.length === 1 ? 'a trovata' : 'e trovate'}</p>`;
+    }
     filteredItems.forEach(item => {
       const r = item.recipe;
       const i = item.index;
-      list.innerHTML += `
+      const thumbSrc = photoUrl(r.thumb || r.photo);
+      html += `
         <div class="card" onclick="viewRecipe(${i})">
-          <div class="card-header">
-            <strong>${r.title}</strong>
-            <span class="tag">${r.category}</span>
+          <div class="card-row">
+            ${thumbSrc ? `<img class="card-thumb" src="${thumbSrc}" alt="" loading="lazy" onerror="this.style.display='none'">` : ''}
+            <div class="card-body">
+              <div class="card-header">
+                <strong>${r.title}</strong>
+                <span class="tag">${r.category}</span>
+              </div>
+              <small style="color:#718096; display:block; margin-top:5px;">Porzioni base: ${r.baseServings}</small>
+            </div>
           </div>
-          <small style="color:#718096; display:block; margin-top:5px;">Porzioni base: ${r.baseServings}</small>
         </div>
       `;
     });
+    list.innerHTML = html;
   }
 
   async function saveToGitHub(commitMessage) {
@@ -332,6 +527,8 @@
   function openModal() {
     document.getElementById('recipeForm').reset();
     document.getElementById('recipeId').value = '';
+    pendingPhoto = null;
+    showPhotoPreview(null);
     document.getElementById('modalTitle').innerText = 'Nuova Ricetta';
     document.getElementById('recipeModal').style.display = 'flex';
   }
@@ -369,6 +566,35 @@
     };
 
     const isEdit = (id !== '');
+    const oldRecipe = isEdit ? recipes[id] : null;
+
+    // Se la foto non è cambiata, si tiene quella che c'era
+    if (oldRecipe && pendingPhoto === null) {
+      if (oldRecipe.photo) newRecipe.photo = oldRecipe.photo;
+      if (oldRecipe.thumb) newRecipe.thumb = oldRecipe.thumb;
+    }
+
+    // Nuova foto: va caricata su GitHub prima di salvare la ricetta
+    if (pendingPhoto && pendingPhoto !== 'remove') {
+      if (!getToken()) {
+        alert("Imposta il Token GitHub prima di salvare!");
+        promptToken();
+        if (!getToken()) return;
+      }
+      showLoading(true);
+      const base = `${PHOTO_DIR}/${slugify(newRecipe.title)}-${Date.now()}`;
+      try {
+        await uploadRepoFile(`${base}.jpg`, pendingPhoto.full, `Foto: ${newRecipe.title}`);
+        await uploadRepoFile(`${base}-mini.jpg`, pendingPhoto.thumb, `Miniatura: ${newRecipe.title}`);
+      } catch (err) {
+        showLoading(false);
+        alert('Errore nel caricamento della foto: ' + err.message);
+        return;
+      }
+      newRecipe.photo = `${base}.jpg`;
+      newRecipe.thumb = `${base}-mini.jpg`;
+    }
+
     if (isEdit) {
       recipes[id] = newRecipe;
     } else {
@@ -379,6 +605,11 @@
     const success = await saveToGitHub(commitMsg);
 
     if (success) {
+      // La vecchia foto, sostituita o rimossa, viene tolta dal repo
+      if (oldRecipe && pendingPhoto !== null && oldRecipe.photo) {
+        await deleteRecipePhotos(oldRecipe);
+      }
+      pendingPhoto = null;
       closeModal();
       updateCategoryUI();
       renderRecipes();
@@ -399,6 +630,16 @@
       linkEl.innerHTML = '';
     }
 
+    const photoEl = document.getElementById('viewPhoto');
+    if (recipe.photo) {
+      photoEl.onerror = () => { photoEl.style.display = 'none'; };
+      photoEl.src = photoUrl(recipe.photo);
+      photoEl.style.display = 'block';
+    } else {
+      photoEl.removeAttribute('src');
+      photoEl.style.display = 'none';
+    }
+
     document.getElementById('viewInstructions').innerText = recipe.instructions;
     document.getElementById('deleteBtn').onclick = () => { deleteRecipe(index); };
     
@@ -417,6 +658,10 @@
     document.getElementById('category').value = recipe.category;
     document.getElementById('link').value = recipe.link || '';
     document.getElementById('baseServings').value = recipe.baseServings;
+
+    pendingPhoto = null;
+    document.getElementById('photoInput').value = '';
+    showPhotoPreview(recipe.photo ? photoUrl(recipe.photo) : null);
 
     // Formatta la lista ingredienti usando ;
     const ingText = recipe.ingredients
@@ -445,10 +690,13 @@
 
   async function deleteRecipe(index) {
     if (confirm('Vuoi davvero eliminare questa ricetta?')) {
-      const deletedTitle = recipes[index].title;
+      const deleted = recipes[index];
+      const deletedTitle = deleted.title;
       recipes.splice(index, 1);
       const success = await saveToGitHub(`Eliminata ricetta: ${deletedTitle}`);
       if (success) {
+        await deleteRecipePhotos(deleted);
+        showLoading(false);
         closeViewModal();
         updateCategoryUI();
         renderRecipes();
